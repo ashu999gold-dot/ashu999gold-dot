@@ -1,8 +1,8 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
+<!-- Animated 360° Crimson Eclipse Castle Banner (Blender EEVEE Next) -->
 <a href="https://ashu999gold-dot.github.io">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:070B19,25:1E1B4B,50:4338CA,75:00F5FF,100:FF00C8&text=ASHUTOSH%20KUMAR&fontColor=FFFFFF&fontSize=62&fontAlignY=40&desc=MECHANICAL%20ENGINEERING%20%E2%80%A2%20ARTIFICIAL%20INTELLIGENCE%20%E2%80%A2%20ROBOTICS&descSize=15&descAlignY=62&animation=twinkling" width="100%" alt="Ashutosh Kumar Cyberpunk Banner"/>
+  <img src="./assets/crimson-castle-360.webp" width="100%" alt="Ashutosh Kumar — 360° Crimson Eclipse Citadel Banner"/>
 </a>
 
 <!-- Fluid Typing Animation -->
