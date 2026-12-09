@@ -6,7 +6,7 @@
 </a>
 
 <!-- Fluid Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=800&color=00F5FF&center=true&vCenter=true&width=700&lines=Mechanical+Engineering+%40+IIT+Gandhinagar;Artificial+Intelligence+(AI)+Minor;Robotics%2C+MuJoCo+Dynamics+%26+3D+Simulations;Full-Stack+Architect+%26+Interactive+WebGL;Building+Intelligent+Systems+from+First+Principles." alt="Animated Role Titles"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=800&color=0891B2&center=true&vCenter=true&width=700&lines=Mechanical+Engineering+%40+IIT+Gandhinagar;Artificial+Intelligence+(AI)+Minor;Robotics%2C+MuJoCo+Dynamics+%26+Sim-to-Real;Full-Stack+Architect+%26+Interactive+WebGL;Building+Intelligent+Systems+from+First+Principles." alt="Animated Role Titles"/>
 
 <br/>
 
@@ -44,9 +44,9 @@ identity:
   status: Active Engineering & Autonomous Development
 
 core_focus:
-  - Multibody Dynamics & Contact-Based Robotics (MuJoCo, Rigid Body Kinematics)
+  - Continuum & Multibody Robotics (MuJoCo, QP-CBF, RRT-Connect, Sim-to-Real)
   - Computational Mechanics & Symplectic Numerical Simulators (Velocity Verlet, SI Engine)
-  - Applied Artificial Intelligence & Intelligent Agents (PyTorch, Google Gemini API)
+  - Applied Artificial Intelligence & Autonomous Agents (PyTorch, Google Gemini API)
   - High-Performance Web Applications & 3D Interactive Graphics (React 19, TypeScript, Three.js)
 
 engineering_doctrine:
@@ -70,6 +70,25 @@ Whether computing multi-joint momentum transfer for humanoid robotics in **MuJoC
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🦾 [Continuum Manipulator — Obstacle-Aware Tendon-Driven Robotics](https://github.com/ashu999gold-dot/continuum-manipulator)
+
+**Full-Stack 2-Segment Continuum Arm: MuJoCo Digital Twin, Hybrid QP-CBF Control & Sim-to-Real Hardware**
+
+- **Physics & Morphology**: 2-segment 3D spatial continuum arm (4 bending DOFs, 320 mm total length) modeled as a 16-link Pseudo-Rigid-Body backbone in **MuJoCo 4.1+** (with interactive **MuJoCo Studio**), driven by 6 unilateral pulling-only Dyneema tendons (`forcerange=[-35, 0]`).
+- **Hybrid Obstacle-Aware Control**: Combines a 4D curvature-space **RRT-Connect** global planner with a 50 Hz **OSQP Whole-Body QP-CBF** local safety filter enforcing clearance across all 16 spacer disks.
+- **Visual Shape Fusion & Sim-to-Real**: Dual-camera 3D marker triangulation fused via Gauss-Newton complementary estimation, sharing a unified `DeviceLayer` abstraction with 6× **Feetech STS3215** servos and parametric 3D-printable CAD + BOM.
+
+`MUJOCO 4.1+` `PYTHON` `OSQP` `QP-CBF` `RRT-CONNECT` `OPENCV` `FEETECH STS3215` `PYTEST`
+
+<br/>
+
+📂 [**GitHub Repository**](https://github.com/ashu999gold-dot/continuum-manipulator)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🪐 [ORBITLAB — 3D Two-Body Gravitational Simulator](https://github.com/ashu999gold-dot/OrbitLab)
@@ -77,9 +96,9 @@ Whether computing multi-joint momentum transfer for humanoid robotics in **MuJoC
 **Interactive Orbital Mechanics & Symplectic Numerical Laboratory**
 
 - Scientifically rigorous 3D celestial simulator solving the mutual Newtonian two-body problem in pure SI units.
-- Implements a 2nd-order, time-reversible **kick-drift-kick Velocity Verlet** symplectic integrator that preserves phase-space volume and guarantees bounded energy conservation ($|\Delta E/E| < 0.05\%$).
-- Models dynamic center-of-mass barycentric coordinates (demonstrates Earth's mantle barycenter at $4,671\text{ km}$ and zero-momentum binary dances).
-- Real-time telemetry dashboard measuring instantaneous vector accelerations, Vis-Viva energy invariants, and conic orbit classification ($e < 1, e = 1, e > 1$).
+- Implements a 2nd-order, time-reversible **kick-drift-kick Velocity Verlet** symplectic integrator that preserves phase-space volume and guarantees bounded energy conservation (`|ΔE/E| < 0.05%`).
+- Models dynamic center-of-mass barycentric coordinates (demonstrates Earth's mantle barycenter at `4,671 km` and zero-momentum binary dances).
+- Real-time telemetry dashboard measuring instantaneous vector accelerations, Vis-Viva energy invariants, and conic orbit classification (`e < 1`, `e = 1`, `e > 1`).
 - Verified by **24 automated Vitest unit tests** and accompanied by a complete 5-minute Full HD demonstration video.
 
 `REACT 19` `TYPESCRIPT` `THREE.JS` `R3F` `VELOCITY VERLET` `TAILWIND` `VITEST`
@@ -97,7 +116,7 @@ Whether computing multi-joint momentum transfer for humanoid robotics in **MuJoC
 
 - Physically accurate continuous multibody dynamic simulation of an authentic **Unitree G1 Humanoid** (47 rigid bodies, 43 active DoFs) in **MuJoCo 3.14**.
 - **100% Pure Contact Dynamics**: Zero weld constraints, zero position teleportation, zero velocity injection (`qvel`). Launch velocity arises strictly from multi-joint momentum transfer and Coulomb friction.
-- Unconstrained 3D parabolic projectile flight governed by pure gravity with analytical trajectory agreement error $< 0.4\text{ mm}$.
+- Unconstrained 3D parabolic projectile flight governed by pure gravity with analytical trajectory agreement error `< 0.4 mm`.
 - Predictive ballistic interception with active joint impedance damping and compliant finger cradle grasping without ball rebound.
 
 `MUJOCO 3.14` `PYTHON 3.12` `ROBOTICS` `RIGID-BODY DYNAMICS` `NUMPY` `SCIPY`
@@ -140,7 +159,7 @@ Whether computing multi-joint momentum transfer for humanoid robotics in **MuJoC
 **Intelligent Timetable Generator for IIT Gandhinagar**
 
 - Algorithmic schedule builder that resolves multi-course slot constraints, detects time clashes, and automates course selection for IITGN students.
-- Generates conflicts-free personalized schedules with one-click ICS calendar export.
+- Generates conflict-free personalized schedules with one-click ICS calendar export.
 
 `REACT` `TYPESCRIPT` `SUPABASE` `TAILWIND`
 
@@ -272,7 +291,8 @@ Whether computing multi-joint momentum transfer for humanoid robotics in **MuJoC
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="AI & ML Frameworks"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/MuJoCo-3.14-0A84FF?style=for-the-badge&logo=google&logoColor=white" alt="MuJoCo"/>
+  <img src="https://img.shields.io/badge/MuJoCo-4.1+-0A84FF?style=for-the-badge&logo=google&logoColor=white" alt="MuJoCo"/>
+  <img src="https://img.shields.io/badge/OSQP-QP--CBF%20Control-7C3AED?style=for-the-badge" alt="OSQP"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"/>
   <img src="https://img.shields.io/badge/Symplectic%20Physics-Verlet-10B981?style=for-the-badge" alt="Verlet"/>
@@ -296,7 +316,7 @@ Whether computing multi-joint momentum transfer for humanoid robotics in **MuJoC
 <p align="center">
   <img src="https://img.shields.io/badge/Vitest-Automated%20Testing-FCC72B?style=for-the-badge&logo=vitest&logoColor=black" alt="Vitest"/>
   <img src="https://img.shields.io/badge/Playwright-E2E%20Automation-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
-  <img src="https://img.shields.io/badge/FFmpeg-8.1.1-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg"/>
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg"/>
 </p>
 
 </div>
@@ -307,23 +327,8 @@ Whether computing multi-joint momentum transfer for humanoid robotics in **MuJoC
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ashu999gold-dot&show_icons=true&hide_border=true&bg_color=070B19&title_color=00F5FF&icon_color=FF00C8&text_color=E2E8F0&rank_icon=github" width="100%" alt="GitHub Statistics"/>
-
-</td>
-<td width="50%" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashu999gold-dot&layout=compact&hide_border=true&bg_color=070B19&title_color=00F5FF&text_color=E2E8F0" width="100%" alt="Top Languages"/>
-
-</td>
-</tr>
-</table>
-
 <!-- GitHub Streak Stats -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ashu999gold-dot&theme=tokyonight&background=070B19&border=1E293B&stroke=00F5FF&ring=00F5FF&fire=FF00C8&currStreakLabel=00F5FF" width="100%" alt="GitHub Streak Stats"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ashu999gold-dot&theme=tokyonight&background=070B19&border=1E293B&stroke=00F5FF&ring=00F5FF&fire=FF00C8&currStreakLabel=00F5FF" width="75%" alt="GitHub Streak Stats"/>
 
 </div>
 
